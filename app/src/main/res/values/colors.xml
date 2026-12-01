@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores institucionales UTEQ (verde y dorado) -->
+    <color name="uteq_verde">#0B7A3B</color>
+    <color name="uteq_verde_oscuro">#064D25</color>
+    <color name="uteq_verde_claro">#E6F2EA</color>
+    <color name="uteq_dorado">#F2B705</color>
+    <color name="uteq_dorado_claro">#FFF4CC</color>
+
+    <color name="fondo">#F4F7F5</color>
+    <color name="texto_principal">#1E2A23</color>
+    <color name="texto_secundario">#5F6B64</color>
+
+    <!-- Colores de categoría de noticia (los mismos que usa la web de la UTEQ) -->
+    <color name="cat_institucional">#5A884B</color>
+    <color name="cat_academica">#D3D006</color>
+    <color name="cat_investigacion">#CA9E12</color>
+    <color name="cat_social">#15633C</color>
+
+    <!-- Textos e íconos de las filas -->
+    <color name="revista_titulo">#4CAF50</color>
+    <color name="texto_titulo">#3A3A3A</color>
+    <color name="texto_enlace">#5B3FA8</color>
+    <color name="icono_azul">#5C6BC0</color>
+    <color name="icono_enlace">#1A1AE6</color>
+    <color name="icono_rojo">#FF0000</color>
+    <color name="divisor">#DDDDDD</color>
+    <color name="placeholder">#E0E0E0</color>
+</resources>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fila del ListView de videos: título, portada, fecha y enlace a YouTube -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp">
+
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="@color/texto_titulo"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <!-- Portada del video: también abre el video al tocarla -->
+    <ImageView
+        android:id="@+id/imgPortada"
+        android:layout_width="260dp"
+        android:layout_height="146dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:contentDescription="Portada del video"
+        android:foreground="?attr/selectableItemBackground"
+        android:scaleType="centerCrop" />
+
+    <TextView
+        android:id="@+id/txtFecha"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:drawableStart="@drawable/ic_calendario"
+        android:drawablePadding="12dp"
+        android:gravity="center_vertical"
+        android:textColor="@color/texto_titulo"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtEnlace"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="?attr/selectableItemBackground"
+        android:drawableStart="@drawable/ic_video"
+        android:drawablePadding="10dp"
+        android:gravity="center_vertical"
+        android:textColor="@color/texto_enlace"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+</LinearLayout>

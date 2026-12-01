@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".actRevistas">
+
+    <!-- Encabezado: escudo UTEQ + logo "UTEQ Noticias" -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="12dp"
+        android:paddingTop="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="12dp">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="92dp"
+            android:adjustViewBounds="true"
+            android:contentDescription="Escudo UTEQ"
+            android:scaleType="fitCenter"
+            android:src="@drawable/img_escudo_uteq" />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="88dp"
+            android:layout_marginStart="24dp"
+            android:layout_weight="1"
+            android:contentDescription="Logo UTEQ Noticias"
+            android:scaleType="fitCenter"
+            android:src="@drawable/img_uteq_noticias" />
+    </LinearLayout>
+
+    <!-- Contenedor de la lista: ListView + indicador de carga + mensaje vacío -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ListView
+            android:id="@+id/lvRevistas"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="@color/divisor"
+            android:dividerHeight="1dp"
+            android:listSelector="@android:color/transparent"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:scrollbarStyle="outsideOverlay"
+            android:clipToPadding="false" />
+
+        <ProgressBar
+            android:id="@+id/progressRevistas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:indeterminateTint="@color/uteq_verde"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/txtVacio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="No hay registros para mostrar"
+            android:textColor="@color/texto_secundario"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <!-- Pie de página -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp"
+        android:text="@string/pie_uteq"
+        android:textColor="@color/texto_titulo"
+        android:textSize="15sp" />
+
+</LinearLayout>

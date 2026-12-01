@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fila del ListView de revistas: portada a la IZQUIERDA e información a la DERECHA -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp">
+
+    <ImageView
+        android:id="@+id/imgPortada"
+        android:layout_width="0dp"
+        android:layout_height="260dp"
+        android:layout_weight="1"
+        android:contentDescription="Portada de la revista"
+        android:scaleType="fitCenter" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txtTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textColor="@color/revista_titulo"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtFecha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:drawableStart="@drawable/ic_calendario"
+            android:drawablePadding="10dp"
+            android:gravity="center_vertical"
+            android:textColor="@color/texto_titulo"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Enlace: al tocarlo se abre el PDF de la revista en el navegador -->
+        <TextView
+            android:id="@+id/txtEnlace"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="?attr/selectableItemBackground"
+            android:drawableStart="@drawable/ic_pdf"
+            android:drawablePadding="10dp"
+            android:gravity="center_vertical"
+            android:textColor="@color/texto_enlace"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

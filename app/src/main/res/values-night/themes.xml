@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Se usan los mismos colores UTEQ también en modo oscuro -->
+    <style name="Base.Theme.AppNoticiasUTEQ" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/uteq_verde</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/uteq_verde_claro</item>
+        <item name="colorOnPrimaryContainer">@color/uteq_verde_oscuro</item>
+        <item name="colorSecondary">@color/uteq_dorado</item>
+        <item name="colorOnSecondary">@color/uteq_verde_oscuro</item>
+        <item name="colorSecondaryContainer">@color/uteq_dorado_claro</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/texto_principal</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="elevationOverlayEnabled">false</item>
+    </style>
+</resources>
